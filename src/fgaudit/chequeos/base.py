@@ -45,7 +45,7 @@ def acepta(politica: Entrada) -> bool:
 
 def nombre_politica(politica: Entrada) -> str:
     nombre = politica.valor("name")
-    return f'politica {politica.nombre} "{nombre}"' if nombre else f"politica {politica.nombre}"
+    return f'política {politica.nombre} "{nombre}"' if nombre else f"política {politica.nombre}"
 
 
 def evidencia_politica(vdom: str | None, politica: Entrada, detalle: str, linea: int | None = None) -> Evidencia:

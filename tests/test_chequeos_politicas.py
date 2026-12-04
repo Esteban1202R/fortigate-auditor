@@ -9,7 +9,7 @@ def test_fg001_any_any_accept_es_hallazgo_con_la_linea_del_edit():
     [evidencia] = revisar("FG-001", texto)
 
     assert evidencia.seccion == "firewall policy"
-    assert "politica 4" in evidencia.objeto
+    assert "política 4" in evidencia.objeto
     assert evidencia.linea == texto.splitlines().index("    edit 4") + 1
 
 
@@ -36,7 +36,7 @@ def test_fg002_wan_a_lan_con_all_es_hallazgo():
     [evidencia] = revisar("FG-002", politicas(politica(2, srcintf='"wan1"', dstintf='"internal"',
                                                        dstaddr='"srv-interno"', service='"ALL"')))
 
-    assert "politica 2" in evidencia.objeto
+    assert "política 2" in evidencia.objeto
     assert "wan1" in evidencia.detalle
 
 
@@ -127,7 +127,7 @@ def test_fg004_deny_sin_registro_no_aplica():
 def test_fg005_politica_deshabilitada_es_hallazgo():
     [evidencia] = revisar("FG-005", politicas(politica(1), politica(9, extra="set status disable")))
 
-    assert "politica 9" in evidencia.objeto
+    assert "política 9" in evidencia.objeto
 
 
 def test_fg005_politicas_habilitadas_no_aplican():
