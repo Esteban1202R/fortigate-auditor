@@ -117,7 +117,8 @@ def wan_hacia_adentro_con_all(config: Configuracion) -> list[Evidencia]:
     explicacion=(
         "Telnet, FTP, TFTP, rlogin, SNMP v1/v2c y HTTP mandan usuarios, contraseñas y datos sin cifrar: cualquiera en "
         "el camino los captura con un sniffer. HTTP de navegación hacia internet no se marca (eso lo controla el "
-        "filtrado web); sí se marca HTTP hacia servidores internos o publicados. Los grupos de servicios se expanden."
+        "filtrado web); sí se marca HTTP hacia servidores internos o publicados. Los grupos de servicios se expanden. "
+        "El servicio predefinido SNMP no distingue versiones: si el tráfico es SNMPv3 (cifrado), basta documentarlo."
     ),
     recomendacion=(
         "Cambiar a SSH/SFTP, HTTPS y SNMPv3. Si un sistema legado obliga a mantener el protocolo, limitar origen y "
