@@ -40,7 +40,7 @@ def main(argv: list[str] | None = None) -> int:
 
 def _listar() -> int:
     for c in TODOS:
-        print(f"{c.id} [{c.severidad:>7}] {c.titulo}  (ISO 27001: {', '.join(c.iso)})")
+        print(informe.sin_tildes(f"{c.id} [{c.severidad:>7}] {c.titulo}  (ISO 27001: {', '.join(c.iso)})"))
     return 0
 
 
